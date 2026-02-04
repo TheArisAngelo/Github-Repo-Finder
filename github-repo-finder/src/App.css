@@ -1,0 +1,175 @@
+/* src/App.css */
+
+/* General Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px;
+  background-color: linear-gradient(135deg, #6a1b9a, #8e24aa);
+  color: #fff;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #490985;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+select {
+  background-color: #fff;
+  border: 2px solid #9c27b0;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: #333;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+select:focus {
+  outline: none;
+  border-color: #8e24aa;
+  box-shadow: 0 0 8px rgba(142, 36, 170, 0.8);
+}
+
+select:hover {
+  border-color: #8e24aa;
+}
+
+button {
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  background-color: #8e24aa;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  background-color: #6a1b9a;
+  transform: translateY(-2px);
+}
+
+button:active {
+  background-color: #4a148c;
+  transform: translateY(2px);
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Repository Component */
+.repository {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 30px;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+  max-width: 650px;
+  width: 100%;
+  text-align: left;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.repository:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  border-color: #8e24aa;
+}
+
+.repository h2 {
+  font-size: 1.8rem;
+  color: #6a1b9a;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+.repository p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+.repository a {
+  color: #8e24aa;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.repository a:hover {
+  color: #6a1b9a;
+  text-decoration: underline;
+}
+
+/* Loading State */
+.loading {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #6a1b9a;
+}
+
+/* Empty or Error States */
+.error {
+  color: #e74c3c;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.no-repo {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #999;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .App {
+    padding: 30px 15px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .repository {
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .repository h2 {
+    font-size: 1.6rem;
+  }
+
+  select, button {
+    width: 100%;
+    max-width: 400px;
+  }
+}
